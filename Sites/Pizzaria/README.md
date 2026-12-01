@@ -1,4 +1,4 @@
-Site de Pizzaria
+# Site de Pizzaria
 
 Este projeto consiste na criação de um site de uma pizzaria fictícia, desenvolvido para demonstrar os conhecimentos adquiridos em desenvolvimento web e criação de páginas.
 
