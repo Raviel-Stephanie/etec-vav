@@ -1,0 +1,118 @@
+
+body {
+    background-color: #f3eee6;
+    color: #292929;
+    font-family: Georgia, serif;
+}
+
+
+
+.menu {
+    background-color: #20202d;
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    color: #e9d9bd !important;
+    letter-spacing: 3px;
+    font-size: 23px;
+}
+
+.nav-link {
+    color: #eee6dc !important;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: #c99b65 !important;
+}
+
+
+
+.banner {
+    height: 450px;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("https://images.unsplash.com/photo-1513104890138-7c749659a591?w=1500");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.banner h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.banner p {
+    font-size: 18px;
+}
+
+
+
+.secao {
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.apresentacao {
+    line-height: 1.8;
+}
+
+
+
+.card {
+    border: none;
+    box-shadow: 0 3px 10px #00000020;
+}
+
+.card img {
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h5 {
+    color: #29202b;
+}
+
+.card strong {
+    color: #a94435;
+    font-size: 19px;
+}
+
+
+
+.btn-danger {
+    background-color: #a94435;
+    border: none;
+}
+
+.btn-danger:hover {
+    background-color: #813328;
+}
+
+
+
+img {
+    max-width: 100%;
+}
+
+
+
+.rodape {
+    background-color: #20202d;
+    color: #eee6dc;
+    text-align: center;
+    padding: 22px;
+}
+
+.rodape p {
+    margin: 0;
+    font-size: 13px;
+}
